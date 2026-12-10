@@ -1,0 +1,65 @@
+
+ONLINE EXAMINATION REQUIREMENTS
+
+1. DEVICE REQUIREMENTS
+
+Students must have a laptop or desktop computer to attend the online examination.
+
+The device should have a properly functioning keyboard and mouse or touchpad.
+
+The device should have sufficient battery power or a continuous power supply.
+
+2. INTERNET REQUIREMENTS
+
+A stable internet connection is required throughout the examination.
+
+Students should ensure that their internet connection is working properly before starting.
+
+A backup internet connection is recommended.
+
+3. BROWSER REQUIREMENTS
+
+Students should use an updated web browser.
+
+Google Chrome, Mozilla Firefox, and Microsoft Edge are supported browsers.
+
+Students should enable JavaScript in their browser.
+
+4. CAMERA AND MICROPHONE
+
+A working webcam may be required for examinations with online proctoring.
+
+A working microphone may be required if the examination instructions specify it.
+
+Students should check their camera and microphone permissions before the examination.
+
+5. LOGIN REQUIREMENTS
+
+Students must have valid examination login credentials.
+
+Students should know their registered email address or username.
+
+Students should keep their registration number available.
+
+6. ENVIRONMENT REQUIREMENTS
+
+Students should attend the examination from a quiet and well-lit environment.
+
+Students should avoid interruptions during the examination.
+
+Students should keep their examination workspace clean.
+
+7. PRE-EXAMINATION CHECKLIST
+
+Check the internet connection.
+
+Check the device and power supply.
+
+Check browser compatibility.
+
+Check camera and microphone if required.
+
+Keep login credentials ready.
+
+Read the examination instructions before starting.
+

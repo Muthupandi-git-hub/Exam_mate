@@ -1,0 +1,170 @@
+
+ONLINE EXAMINATION GUIDE
+
+1. INTRODUCTION
+
+An online examination is a method of conducting examinations through the internet using a computer or laptop.
+
+Students can attend examinations from their permitted locations through an online examination portal.
+
+The examination portal provides access to questions, answer submission, and examination instructions.
+
+2. EXAMINATION REGISTRATION
+
+Students must register for the examination using the details requested by their institution.
+
+Students should provide their correct name, registration number, email address, and other required information.
+
+After successful registration, students may receive examination login credentials.
+
+3. HOW TO LOGIN
+
+Step 1: Open the official examination portal.
+
+Step 2: Enter the registered username or email address.
+
+Step 3: Enter the password.
+
+Step 4: Click the Login button.
+
+Step 5: Verify the examination details displayed on the dashboard.
+
+4. BEFORE STARTING THE EXAM
+
+Check the internet connection.
+
+Ensure that the device is working properly.
+
+Close unnecessary applications.
+
+Read the examination instructions carefully.
+
+Check the examination duration and total number of questions.
+
+5. STARTING THE EXAMINATION
+
+Open the available examination from the student dashboard.
+
+Read the instructions displayed on the examination page.
+
+Click the Start Examination button.
+
+The examination timer may begin after starting the examination.
+
+6. ANSWERING QUESTIONS
+
+Read each question carefully before selecting an answer.
+
+For multiple-choice questions, select the most appropriate option.
+
+For descriptive questions, enter the answer in the provided text area.
+
+Use the Next button to move to the next question.
+
+Use the Previous button to revisit earlier questions if permitted.
+
+Some examination portals provide a question navigation panel.
+
+7. SAVING ANSWERS
+
+Some examination portals automatically save answers.
+
+Other portals may require students to click a Save Answer button.
+
+Students should verify whether their answers have been saved.
+
+Students should not assume that an answer is saved without checking the portal.
+
+8. EXAMINATION TIMER
+
+The examination portal may display a countdown timer.
+
+Students should manage their time carefully.
+
+Students should complete and submit their answers before the examination deadline.
+
+Some portals automatically submit the examination when the timer reaches zero.
+
+9. FINAL SUBMISSION
+
+Review the answers if sufficient time is available.
+
+Click the Submit Examination button.
+
+Confirm the submission if a confirmation message appears.
+
+Wait until the portal displays the submission confirmation.
+
+Do not close the browser before submission is confirmed.
+
+10. AFTER EXAMINATION
+
+Students may receive a submission confirmation message.
+
+Some examination portals display the examination status.
+
+Results may be published according to the institution's schedule.
+
+Students should follow official announcements for result information.
+
+11. COMMON TECHNICAL PROBLEMS
+
+LOGIN FAILURE
+
+Check the username and password.
+
+Verify the registered login credentials.
+
+Contact examination support if the problem continues.
+
+INTERNET DISCONNECTION
+
+Check the internet connection.
+
+Reconnect to the internet.
+
+Follow the instructions displayed by the examination portal.
+
+PAGE NOT RESPONDING
+
+Wait briefly for the page to respond.
+
+Avoid repeatedly refreshing the examination page.
+
+Contact technical support if the issue continues.
+
+ANSWER NOT SAVED
+
+Check the answer status.
+
+Use the Save Answer option if available.
+
+Report the issue to examination support.
+
+SUBMISSION FAILURE
+
+Check whether the submission was completed.
+
+Wait for the confirmation message.
+
+Contact examination support if submission remains unsuccessful.
+
+12. ONLINE EXAMINATION SUPPORT
+
+Students should contact the institution's examination support team for account-related problems, technical failures, examination access issues, and submission problems.
+
+Students should provide their registration number and a clear description of the problem when requesting support.
+
+13. IMPORTANT REMINDER
+
+The exact examination process may differ between institutions and examination platforms.
+
+Students must follow the official instructions provided by their examination authority.
+
+14.Timings
+
+Student must enter the login at sharply 10 AM 
+
+The duration of exam is 2 hrs
+
+The exam has finished around 12 PM
